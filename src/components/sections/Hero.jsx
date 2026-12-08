@@ -127,16 +127,23 @@ export function Hero() {
           }}
           className="relative flex-shrink-0 lg:ml-auto w-full max-w-[290px] sm:max-w-[420px] md:max-w-[500px] lg:max-w-[620px] cursor-pointer group lg:self-start mt-2 sm:mt-0 lg:-mt-[5%] mx-auto lg:mx-0"
         >
-          <img
-            src="/karanPfp.png"
-            alt="Karan Jadhav — Software Engineer"
-            className="w-full h-auto object-cover transition-all duration-300 group-hover:brightness-[1.03] group-hover:contrast-[1.01]"
-            style={{
-              maskImage: 'linear-gradient(to bottom, black 70%, transparent 100%)',
-              WebkitMaskImage: 'linear-gradient(to bottom, black 70%, transparent 100%)',
-            }}
-            loading="eager"
-          />
+          <picture>
+            <source srcSet="/karanPfp.webp" type="image/webp" />
+            <img
+              src="/karanPfp.png"
+              alt="Karan Jadhav — Software Engineer"
+              width={1240}
+              height={1357}
+              className="w-full h-auto object-cover transition-all duration-300 group-hover:brightness-[1.03] group-hover:contrast-[1.01]"
+              style={{
+                maskImage: 'linear-gradient(to bottom, black 70%, transparent 100%)',
+                WebkitMaskImage: 'linear-gradient(to bottom, black 70%, transparent 100%)',
+              }}
+              loading="eager"
+              decoding="async"
+              fetchPriority="high"
+            />
+          </picture>
           {/* Diagonal Glass Shine sweep overlay */}
           <div className="absolute inset-0 pointer-events-none overflow-hidden"
                style={{

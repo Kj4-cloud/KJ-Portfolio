@@ -59,7 +59,7 @@ export function Navbar() {
         initial={{ y: -100, x: "-50%", opacity: 0 }}
         animate={{ y: 0, x: "-50%", opacity: 1 }}
         transition={{ duration: 0.4, ease: 'easeOut' }}
-        className="fixed top-4 left-1/2 z-50 w-[95%] max-w-4xl"
+        className="fixed top-4 left-1/2 z-50 w-[95%] max-w-[540px]"
         role="navigation"
         aria-label="Main navigation"
       >
@@ -80,7 +80,7 @@ export function Navbar() {
                 <button
                   onClick={() => scrollTo(id)}
                   className={`
-                    relative px-3 py-1.5 text-[13px] font-medium rounded-lg
+                    relative px-2.5 py-1.5 text-[13px] font-medium rounded-lg
                     transition-all duration-200 cursor-pointer bg-transparent border-none
                     ${activeSection === id
                       ? 'text-neutral-900'
