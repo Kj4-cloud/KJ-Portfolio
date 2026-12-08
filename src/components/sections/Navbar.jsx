@@ -74,13 +74,13 @@ export function Navbar() {
           </button>
 
           {/* Desktop nav */}
-          <div className="hidden md:flex absolute left-1/2 -translate-x-1/2 items-center gap-1">
+          <div className="hidden ml-9 md:flex absolute left-1/2 -translate-x-1/2 items-center gap-1">
             {navLinks.map(({ id, label }) => (
               <MagneticButton key={id} strength={0.1}>
                 <button
                   onClick={() => scrollTo(id)}
                   className={`
-                    relative px-2.5 py-1.5 text-[13px] font-medium rounded-lg
+                    relative px-2.5 py-1.5 text-[13px] font-medium rounded-lg 
                     transition-all duration-200 cursor-pointer bg-transparent border-none
                     ${activeSection === id
                       ? 'text-neutral-900'
